@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  padding: 1rem;
+  display: flex;
+  justify-content: start;
+  align-items: start;
+}
+.labelWidth {
+  width: 60px;
+  display: inline-block;
+}
+
+.submitBtn {
+  margin-top: 1.25rem;
+}
